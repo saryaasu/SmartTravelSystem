@@ -490,4 +490,7 @@ $RECYCLE.BIN/
  * . d b  
  * . s q l i t e  
  a p p s e t t i n g s . D e v e l o p m e n t . j s o n  
- 
+ "" 
+"*.db" 
+"*.sqlite" 
+"appsettings.Development.json" 
