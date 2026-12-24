@@ -1,0 +1,477 @@
+# İstanbul|TR|41.0082,28.9784|İki kıtayı birleştiren şehir. Tarihî Yarımada bir güne, Boğaz ve Kadıköy ayrı günlere yakışır.
+y Balık ekmek|Eminönü ve Karaköy kıyısında ayaküstü yenir
+y İskender ve döner|Öğle için doyurucu bir klasik
+y Serpme kahvaltı|Hafta sonu Boğaz kıyısında geç kahvaltı geleneği
+y Islak hamburger|Gece yürüyüşü sonrası Taksim klasiği
+o Karaköy|Kafeler, tatlıcılar ve deniz kenarı
+o Moda|Çay bahçeleri ve gün batımı
+o Bebek|Boğaz manzaralı kahve
+g Ayasofya|Cami|60|Bizans'ın en büyük kilisesi olarak yapıldı, kubbesiyle mimarlık tarihini değiştirdi.|41.0086,28.9800
+g Topkapı Sarayı|Tarihî yer|150|Osmanlı padişahlarının dört yüzyıl yaşadığı saray. Harem bölümü ayrı biletlidir.|41.0115,28.9834
+g Sultanahmet Camii|Cami|40|Mavi çinileri ve altı minaresiyle bilinir.|41.0054,28.9768
+g Yerebatan Sarnıcı|Tarihî yer|45|Medusa başlı sütunlarıyla yer altı su deposu.|41.0084,28.9779
+g Kapalıçarşı|Çarşı ve pazar|75|Binlerce dükkânlı tarihî çarşı. Pazar günleri kapalıdır.|41.0107,28.9681
+g Galata Kulesi|Manzara noktası|50|Haliç'i ve Tarihî Yarımada'yı tepeden görür.|41.0256,28.9742
+g Dolmabahçe Sarayı|Tarihî yer|120|Boğaz kıyısında Avrupa tarzı saray. Atatürk son günlerini burada geçirdi.|41.0391,29.0005
+g Süleymaniye Camii|Cami|50|Mimar Sinan'ın kalfalık eseri, avlusu Haliç'e bakar.|41.0162,28.9640
+g Kız Kulesi|Görülecek yer|50|Üsküdar açığında küçük bir adacık üzerinde.|41.0211,29.0041
+# Ankara|TR|39.9334,32.8597|Cumhuriyetin başkenti. Müzeleri güçlü, kale çevresi yürüyerek gezilir.
+y Ankara tava|Kuzu eti ve şehriyeli pilav
+y Aspava usulü dürüm|Yanında bol ikramla gelir
+y Beypazarı kurusu|Tereyağlı, uzun dayanan hediyelik
+o Hamamönü|Restore edilmiş evlerde kahve
+o Tunalı Hilmi|Kafeler ve Kuğulu Park
+g Anıtkabir|Tarihî yer|120|Mustafa Kemal Atatürk'ün anıt mezarı ve Kurtuluş Savaşı müzesi.|39.9251,32.8369
+g Anadolu Medeniyetleri Müzesi|Müze|100|Hitit ve Frig eserleriyle dünyanın önemli arkeoloji müzelerinden.|39.9383,32.8620
+g Ankara Kalesi|Manzara noktası|60|Eski şehrin üstünde, dar sokaklı kale içi.|39.9410,32.8645
+g Hacı Bayram Veli Camii|Cami|40|Yanında Augustus Tapınağı'nın kalıntıları durur.|39.9444,32.8583
+g Rahmi M. Koç Müzesi|Müze|90|Kale kapısı karşısında ulaşım ve sanayi müzesi.|39.9375,32.8640
+g Kuğulu Park|Park ve bahçe|30|Şehrin ortasında küçük ve sevilen bir park.|39.9022,32.8606
+# İzmir|TR|38.4237,27.1428|Ege'nin rahat şehri. Kordon'da yürüyüş ve gün batımı günün en güzel saati.
+y Boyoz|Yanında yumurtayla sabah hamur işi
+y Kumru|Sıcak sandviç, Çeşme usulü
+y Söğüş|Soğuk servis edilen sokak lezzeti
+y İzmir bombası|İçi akışkan çikolatalı kurabiye
+o Kordon|Denize karşı çimlerde oturmak
+o Alsancak|Kafeler ve barlar
+g Saat Kulesi|Görülecek yer|20|Konak Meydanı'nın 1901'den beri simgesi.|38.4189,27.1287
+g Kemeraltı Çarşısı|Çarşı ve pazar|100|Hanlar, baharatçılar ve eski sokaklar.|38.4190,27.1330
+g Agora Açık Hava Müzesi|Tarihî yer|60|Şehrin ortasında Roma dönemi pazar yeri.|38.4187,27.1386
+g Asansör|Manzara noktası|40|İki mahalleyi bağlayan tarihî asansör, terası körfeze bakar.|38.4076,27.1200
+g Kadifekale|Manzara noktası|45|Körfezi tepeden gören eski kale.|38.4135,27.1440
+g İzmir Arkeoloji Müzesi|Müze|70|Ege antik kentlerinden heykeller.|38.4147,27.1278
+g Kültürpark|Park ve bahçe|45|Fuar alanını da barındıran büyük şehir parkı.|38.4290,27.1440
+# Antalya|TR|36.8969,30.7133|Deniz, antik kentler ve şelaleler bir arada. Yazın geziyi sabah erkene alın.
+y Piyaz|Tahinli Antalya usulü
+y Şiş köfte|Piyazın yanında yenir
+y Bergamot reçeli|Hediyelik turunçgil reçelleri
+o Kaleiçi|Eski evlerde avlulu kafeler
+o Konyaaltı|Sahil boyunca oturma yerleri
+g Kaleiçi|Tarihî yer|90|Osmanlı evleri ve dar sokaklarıyla eski şehir.|36.8843,30.7056
+g Hadrianus Kapısı|Tarihî yer|20|İmparator Hadrianus'un ziyareti için yapılan üç kemerli kapı.|36.8853,30.7086
+g Antalya Müzesi|Müze|100|Perge heykelleriyle ünlü. Yenileme nedeniyle kapalı olabilir, gitmeden bakın.|36.8854,30.6800
+g Düden Şelalesi|Şelale|60|Yukarı şelalede suyun arkasından yürünür.|36.9636,30.7270
+g Konyaaltı Plajı|Plaj|150|Dağ manzaralı uzun çakıl plaj.|36.8650,30.6400
+g Perge Antik Kenti|Tarihî yer|100|Sütunlu caddesi ve stadyumuyla büyük bir antik kent.|36.9610,30.8540
+g Hıdırlık Kulesi|Manzara noktası|25|Karaalioğlu Parkı'nın ucunda gün batımı noktası.|36.8805,30.7030
+# Göreme|TR|38.6431,34.8289|Kapadokya'nın kalbi. Balon turu için ilk sabahı ayırın, hava iptal ederse yedek gününüz olur.
+y Testi kebabı|Toprak testide pişer, masada kırılır
+y Mantı|Kayseri usulü küçük mantı
+y Kapadokya şarapları|Yerel üzümlerden
+o Uçhisar|Vadiye bakan teraslar
+o Göreme merkez|Mağara kafeler
+g Göreme Açık Hava Müzesi|Müze|120|Kayaya oyulmuş freskli kiliseler, UNESCO mirası.|38.6400,34.8450
+g Uçhisar Kalesi|Manzara noktası|50|Bölgenin en yüksek doğal kalesi.|38.6300,34.8055
+g Paşabağları|Görülecek yer|45|Şapkalı peribacalarının en güzelleri.|38.6790,34.8540
+g Güvercinlik Vadisi|Manzara noktası|75|Uçhisar ile Göreme arasında yürüyüş yolu.|38.6360,34.8130
+g Derinkuyu Yeraltı Şehri|Tarihî yer|90|Çok katlı yeraltı yerleşimi. Dar alanlardan rahatsız olanlara uygun değildir.|38.3735,34.7350
+g Zelve Açık Hava Müzesi|Müze|75|Terk edilmiş kaya köyü.|38.6710,34.8640
+g Avanos|Görülecek yer|75|Kızılırmak kıyısında çömlek atölyeleri.|38.7150,34.8467
+# Trabzon|TR|41.0027,39.7168|Karadeniz'in yeşili ve yaylaları. Yağmurluk her mevsim gerekir.
+y Akçaabat köftesi|Yanında piyaz ve ayran
+y Kuymak|Mısır unu, tereyağı ve peynir
+y Hamsi|Kışın tava ve pilav olarak
+y Laz böreği|Muhallebili şerbetli tatlı
+o Boztepe|Şehre karşı semaverde çay
+o Uzungöl çevresi|Göl kenarında kahvaltı
+g Sümela Manastırı|Tarihî yer|150|Altındere Vadisi'nde sarp kayaya kurulmuş manastır.|40.6900,39.6583
+g Uzungöl|Görülecek yer|150|Dağların arasında göl ve köy.|40.6190,40.2960
+g Ayasofya Camii|Cami|45|Freskleriyle Bizans yapısı, denize bakar.|41.0033,39.6961
+g Boztepe|Manzara noktası|60|Şehri ve limanı gören seyir tepesi.|40.9920,39.7330
+g Atatürk Köşkü|Müze|50|Soğuksu'da çam ağaçları içinde beyaz köşk.|40.9790,39.6890
+g Trabzon Müzesi|Müze|50|Kostaki Konağı'nda.|41.0050,39.7290
+# Gaziantep|TR|37.0662,37.3833|Türkiye'nin yemek başkenti. Günü öğünlere göre planlayın.
+y Baklava|Fıstıklı, sabah tazesi en iyisi
+y Beyran|Sabah içilen acılı kuzu çorbası
+y Ali Nazik|Közlenmiş patlıcan ve et
+y Katmer|Kaymaklı fıstıklı kahvaltılık
+o Bakırcılar Çarşısı çevresi|Tarihî hanlarda menengiç kahvesi
+o Bey Mahallesi|Taş evlerde kafeler
+g Zeugma Mozaik Müzesi|Müze|120|Çingene Kızı mozaiğinin evi.|37.0750,37.3856
+g Gaziantep Kalesi|Tarihî yer|50|Şehrin ortasındaki kale. Depremde hasar gördü, ziyarete açık mı bakın.|37.0664,37.3833
+g Bakırcılar Çarşısı|Çarşı ve pazar|75|Bakır döven ustalar ve baharatçılar.|37.0640,37.3850
+g Emine Göğüş Mutfak Müzesi|Müze|45|Antep mutfağını anlatır.|37.0640,37.3820
+g Bey Mahallesi|Tarihî yer|60|Avlulu taş evler ve dar sokaklar.|37.0640,37.3760
+g Gaziantep Hayvanat Bahçesi|Hayvanat bahçesi|150|Türkiye'nin en büyüklerinden, çocuklu ailelere uygun.|37.0406,37.2980
+# Şanlıurfa|TR|37.1674,38.7955|Göbeklitepe'nin kapısı. Yazın öğle saatlerini kapalı yerlerde geçirin.
+y Ciğer kebabı|Sabah kahvaltısında bile yenir
+y Lahmacun|Urfa isotuyla
+y Şıllık|Cevizli şerbetli krep tatlısı
+o Balıklıgöl çevresi|Çay bahçeleri
+o Gümrük Hanı|Avluda mırra ve çay
+g Göbeklitepe|Tarihî yer|120|Yaklaşık 11.500 yıllık, bilinen en eski anıtsal yapılardan.|37.2232,38.9225
+g Balıklıgöl|Görülecek yer|60|Hz. İbrahim anlatısıyla bağlantılı kutsal göl.|37.1478,38.7843
+g Şanlıurfa Arkeoloji Müzesi|Müze|120|Göbeklitepe buluntuları ve Urfa Adamı heykeli.|37.1530,38.7830
+g Haleplibahçe Mozaik Müzesi|Müze|50|Amazon kraliçeleri mozaikleri.|37.1520,38.7820
+g Gümrük Hanı|Çarşı ve pazar|45|Osmanlı hanı ve çevresinde çarşı.|37.1500,38.7900
+g Harran|Tarihî yer|100|Konik kubbeli evler ve eski üniversite kalıntıları.|36.8640,39.0310
+# Mardin|TR|37.3212,40.7245|Mezopotamya ovasına bakan taş şehir. Rahat ayakkabı şart, sokaklar merdivenli.
+y Kaburga dolması|Pirinçli kuzu kaburga
+y Sembusek|Kapalı lahmacun
+y Badem şekeri|Mavi renkli yerel şeker
+o Birinci Cadde|Ovaya bakan teras kafeler
+o Midyat|Taş konaklarda kahve
+g Kasımiye Medresesi|Tarihî yer|50|Avlusundaki havuz insan ömrünü simgeler.|37.3070,40.7200
+g Zinciriye Medresesi|Tarihî yer|45|Mardin'i ve ovayı en güzel gören avlulardan.|37.3140,40.7380
+g Deyrulzafaran Manastırı|Tarihî yer|75|Süryani cemaatinin önemli merkezi.|37.2993,40.7927
+g Mardin Müzesi|Müze|60|Eski patrikhane binasında.|37.3130,40.7350
+g Ulu Cami|Cami|30|Dilimli minaresiyle şehrin simgesi.|37.3120,40.7350
+g Dara Antik Kenti|Tarihî yer|80|Kayaya oyulmuş mezarlar ve su sarnıçları.|37.1790,40.9520
+# Bursa|TR|40.1885,29.0610|Osmanlı'nın ilk başkenti. Kışın Uludağ, yazın yeşil mahalleler.
+y İskender kebap|Doğduğu şehirde yemeden dönmeyin
+y Pideli köfte|Ekonomik ve doyurucu
+y Kestane şekeri|Hediyelik
+o Koza Han|Avluda çınar altında çay
+o Tophane|Şehir manzaralı çay bahçesi
+g Ulu Cami|Cami|45|Yirmi kubbesi ve içindeki şadırvanıyla bilinir.|40.1840,29.0620
+g Yeşil Türbe|Tarihî yer|30|Turkuaz çinili, Çelebi Mehmed'in türbesi.|40.1816,29.0746
+g Koza Han|Çarşı ve pazar|45|İpek ticaretinin yapıldığı 15. yüzyıl hanı.|40.1846,29.0635
+g Cumalıkızık|Tarihî yer|90|Osmanlı köy dokusu, hafta sonu kalabalık olur.|40.1740,29.1720
+g Uludağ Teleferik|Manzara noktası|150|Şehirden dağa uzanan uzun teleferik hattı.|40.1750,29.0900
+g Tophane Saat Kulesi|Manzara noktası|40|Osman ve Orhan Gazi türbelerinin yanında.|40.1870,29.0560
+g Bursa Kent Müzesi|Müze|60|Şehrin tarihini ve el sanatlarını anlatır.|40.1835,29.0670
+# Konya|TR|37.8746,32.4932|Mevlâna'nın şehri. Merkezdeki yerler yürüyerek gezilir.
+y Etliekmek|Bir metreyi bulan ince pide
+y Fırın kebabı|Uzun pişen kuzu
+y Bamya çorbası|Küçük kuru bamyayla
+o Sille|Eski köyde kahvaltı
+o Meram|Dere kenarında çay
+g Mevlâna Müzesi|Müze|75|Yeşil kubbeli dergâh ve türbe.|37.8707,32.5049
+g Karatay Medresesi|Müze|40|Selçuklu çini müzesi.|37.8742,32.4930
+g İnce Minareli Medrese|Müze|40|Taş ve ahşap eserler müzesi.|37.8742,32.4905
+g Alaaddin Camii|Cami|35|Selçuklu sultanlarının türbeleriyle.|37.8733,32.4925
+g Sille|Tarihî yer|90|Kaya evleri ve Aya Elena Kilisesi.|37.9290,32.4200
+g Kelebekler Bahçesi|Park ve bahçe|75|Çocuklu aileler için kapalı tropik bahçe.|37.9420,32.4530
+# Çanakkale|TR|40.1553,26.4142|Şehitlik ve Truva için birer gün ayırın.
+y Sardalya|Asma yaprağında ızgara
+y Peynir helvası|Ezine peyniriyle fırınlanmış
+o Kordon|Boğaz'a karşı kafeler
+o Bozcaada|Bağlar ve deniz için ek gün
+g Truva Antik Kenti|Tarihî yer|90|Homeros'un anlattığı kent, dokuz katmanlı yerleşim.|39.9574,26.2389
+g Troya Müzesi|Müze|90|Antik kentin girişinde modern müze.|39.9590,26.2480
+g Çanakkale Şehitler Abidesi|Tarihî yer|75|Gelibolu Yarımadası'nda büyük anıt.|40.0500,26.2190
+g Çimenlik Kalesi|Müze|60|Deniz müzesi ve Nusret mayın gemisi.|40.1480,26.3990
+g Kilitbahir Kalesi|Tarihî yer|45|Boğaz'ın en dar yerinde yonca planlı kale.|40.1470,26.3800
+g Aynalı Çarşı|Çarşı ve pazar|25|Türküsüyle ünlü küçük çarşı.|40.1490,26.4060
+# Bodrum|TR|37.0344,27.4305|Beyaz evler, koylar ve gece hayatı. Temmuz ve ağustos çok kalabalıktır.
+y Çökertme kebabı|İnce patates üstünde et
+y Kabak çiçeği dolması|Ege klasiği
+y Ot mezeleri|Deniz kenarı sofralarının başlangıcı
+o Gümüşlük|Denizin dibinde masalar
+o Bodrum Marina|Yürüyüş ve kahve
+g Bodrum Kalesi|Müze|120|İçinde sualtı arkeoloji müzesi bulunur.|37.0317,27.4294
+g Halikarnas Mozolesi|Tarihî yer|40|Antik dünyanın yedi harikasından birinin kalıntıları.|37.0379,27.4241
+g Bodrum Antik Tiyatrosu|Tarihî yer|35|Limana bakan antik tiyatro.|37.0400,27.4200
+g Gümüşlük|Görülecek yer|100|Tavşan Adası'na sığ sudan yürünen sahil köyü.|37.0530,27.2330
+g Yel Değirmenleri|Manzara noktası|30|Bodrum ve Gümbet koylarını birlikte görür.|37.0290,27.4130
+g Zeki Müren Sanat Müzesi|Müze|40|Sanatçının evi ve kostümleri.|37.0280,27.4380
+# Fethiye|TR|36.6218,29.1164|Ölüdeniz, koylar ve Likya Yolu. Tekne turu için bir gün ayırın.
+y Balık pazarında balık|Seçip pişirtilir
+y Gözleme|Yörük usulü
+o Çalış Plajı|Gün batımı
+o Kayaköy|Taş evler arasında kafeler
+g Ölüdeniz|Plaj|180|Turkuaz lagün.|36.5500,29.1130
+g Kayaköy|Tarihî yer|90|Terk edilmiş Rum köyü.|36.5760,29.0880
+g Amintas Kaya Mezarları|Tarihî yer|40|Şehre tepeden bakan Likya mezarları.|36.6185,29.1200
+g Saklıkent Kanyonu|Görülecek yer|150|Buz gibi suyun içinde kanyon yürüyüşü.|36.4720,29.4030
+g Kelebekler Vadisi|Manzara noktası|120|Tekneyle ulaşılan koy.|36.4970,29.1280
+g Fethiye Müzesi|Müze|45|Likya eserleri.|36.6230,29.1150
+# Eskişehir|TR|39.7667,30.5256|Öğrenci şehri. Hızlı trenle günübirlik de gezilir.
+y Çiğ börek|Kırım Tatar mutfağından
+y Balaban kebabı|Pide üstünde köfte
+y Met helvası|Çekme helva
+o Porsuk kıyısı|Nehir kenarı kafeler
+o Odunpazarı|Tarihî evlerde kahve
+g Odunpazarı Evleri|Tarihî yer|75|Renkli Osmanlı evleri.|39.7645,30.5255
+g Odunpazarı Modern Müze|Müze|75|Ahşap mimarisiyle ünlü çağdaş sanat müzesi.|39.7660,30.5240
+g Sazova Parkı|Park ve bahçe|120|Masal Şatosu ve bilim merkezi, çocuklar için ideal.|39.7650,30.4720
+g Kurşunlu Camii|Cami|35|Mimar Acem Ali'ye atfedilen külliye.|39.7637,30.5260
+g Yılmaz Büyükerşen Balmumu Müzesi|Müze|50|Yerli ve yabancı ünlülerin heykelleri.|39.7640,30.5235
+g Kentpark|Park ve bahçe|60|Yapay plajı olan park.|39.7760,30.5430
+# Roma|IT|41.8967,12.4822|Açık hava müzesi gibi bir şehir. Kolezyum ve Vatikan biletlerini önceden alın.
+y Carbonara|Yumurta, guanciale ve pecorino
+y Cacio e pepe|Peynir ve karabiberli makarna
+y Supplì|İçi peynirli pirinç köftesi
+y Gelato|Meydanlarda yürürken
+o Trastevere|Akşam yemeği ve canlı sokaklar
+o Monti|Küçük kafeler ve şarap barları
+g Kolezyum|Tarihî yer|90|Gladyatör dövüşlerinin yapıldığı dev amfitiyatro.|41.8902,12.4922
+g Roma Forumu|Tarihî yer|90|Antik Roma'nın siyaset ve ticaret merkezi.|41.8925,12.4853
+g Trevi Çeşmesi|Görülecek yer|25|Dileğinizle bir bozuk para atın. Sabah erken sakindir.|41.9009,12.4833
+g Pantheon|Tarihî yer|45|İki bin yıllık, tepesi açık kubbe.|41.8986,12.4769
+g Vatikan Müzeleri|Müze|180|Sistina Şapeli bu biletle gezilir.|41.9065,12.4536
+g Aziz Petrus Bazilikası|Kilise|90|Kubbesinden bütün Roma görünür.|41.9022,12.4539
+g Navona Meydanı|Görülecek yer|30|Bernini'nin Dört Nehir Çeşmesi.|41.8992,12.4731
+g İspanyol Merdivenleri|Görülecek yer|25|Buluşma noktası, basamaklara oturmak yasaktır.|41.9058,12.4823
+g Borghese Galerisi|Müze|120|Bernini ve Caravaggio. Rezervasyon zorunludur.|41.9142,12.4921
+# Paris|FR|48.8566,2.3522|Mahalle mahalle gezin. Büyük müzelere saatli bilet gerekir.
+y Kruvasan|Mahalle fırınından sabah sıcağı
+y Soğan çorbası|Peynirli ve fırınlanmış
+y Steak frites|Klasik bistro tabağı
+y Makaron|Hediyelik
+o Le Marais|Kafeler ve butikler
+o Saint-Germain|Klasik kafe kültürü
+g Eyfel Kulesi|Manzara noktası|120|Akşam her saat başı ışıldar.|48.8584,2.2945
+g Louvre Müzesi|Müze|180|Mona Lisa ve binlerce eser.|48.8606,2.3376
+g Notre-Dame Katedrali|Kilise|60|Yangından sonra yenilenip Aralık 2024'te açıldı.|48.8530,2.3499
+g Orsay Müzesi|Müze|120|İzlenimci ressamların en büyük koleksiyonu.|48.8600,2.3266
+g Sacré-Cœur|Kilise|60|Montmartre tepesinde beyaz bazilika.|48.8867,2.3431
+g Zafer Takı|Manzara noktası|50|Şanzelize'nin başında, terasına çıkılır.|48.8738,2.2950
+g Lüksemburg Bahçesi|Park ve bahçe|50|Sandalye çekip dinlenmek için.|48.8462,2.3372
+g Sainte-Chapelle|Kilise|45|Vitraylarıyla göz kamaştırır.|48.8554,2.3450
+# Londra|GB|51.5074,-0.1278|Büyük müzelerin çoğu ücretsizdir. Ulaşımda temassız kart yeterli.
+y Fish and chips|Balık ve patates
+y Pazar rostosu|Pub'larda pazar öğleni
+y İkindi çayı|Scone ve minik sandviçlerle
+y Hint mutfağı|Şehrin güçlü yanı
+o Covent Garden|Sokak gösterileri ve kafeler
+o South Bank|Nehir kenarı yürüyüş
+g British Museum|Müze|150|Rosetta Taşı burada. Giriş ücretsiz.|51.5194,-0.1270
+g Londra Kulesi|Tarihî yer|150|Kraliyet mücevherleri.|51.5081,-0.0759
+g Tower Bridge|Görülecek yer|40|Açılır kapanır simge köprü.|51.5055,-0.0754
+g Westminster Manastırı|Kilise|75|Taç giyme törenlerinin yapıldığı kilise.|51.4993,-0.1273
+g Buckingham Sarayı|Görülecek yer|45|Nöbet değişimi günlerine bakın.|51.5014,-0.1419
+g London Eye|Manzara noktası|50|Thames kıyısında dönme dolap.|51.5033,-0.1196
+g Doğa Tarihi Müzesi|Müze|120|Dinozorlar, çocuklar için harika. Ücretsiz.|51.4967,-0.1764
+g Hyde Park|Park ve bahçe|60|Göl kenarında yürüyüş.|51.5073,-0.1657
+g Borough Market|Çarşı ve pazar|60|Yiyecek pazarı.|51.5055,-0.0910
+# Barselona|ES|41.3874,2.1686|Gaudí ve deniz. Sagrada Família biletini haftalar önce alın.
+y Tapas|Paylaşmalık küçük tabaklar
+y Paella|Öğle yemeğinde yenir
+y Pa amb tomàquet|Domatesli ekmek
+y Churros|Sıcak çikolatayla
+o El Born|Şarap barları ve dar sokaklar
+o Gràcia|Meydanlarda yerel hayat
+g Sagrada Família|Kilise|100|Gaudí'nin yapımı süren başyapıtı.|41.4036,2.1744
+g Park Güell|Park ve bahçe|100|Mozaik banklar ve şehir manzarası. Saatli bilet gerekir.|41.4145,2.1527
+g Casa Batlló|Müze|75|Ejderha sırtı gibi çatısı olan ev.|41.3917,2.1649
+g Casa Milà|Müze|75|La Pedrera adıyla da bilinir, çatısı ünlüdür.|41.3954,2.1619
+g Gotik Mahalle|Tarihî yer|75|Orta Çağ sokakları ve katedral.|41.3839,2.1763
+g La Boqueria|Çarşı ve pazar|40|La Rambla üzerinde yiyecek pazarı.|41.3817,2.1716
+g Picasso Müzesi|Müze|80|Sanatçının gençlik dönemi.|41.3852,2.1809
+g Barceloneta Plajı|Plaj|120|Merkeze en yakın plaj.|41.3784,2.1925
+# Amsterdam|NL|52.3676,4.9041|Kanallar ve bisiklet şehri. Anne Frank Evi biletleri yalnızca internetten satılır.
+y Stroopwafel|Karamelli ince waffle
+y Patates kızartması|Mayonezli külahta
+y Haring|Tuzlanmış ringa balığı
+y Rijsttafel|Endonezya usulü çok çeşitli sofra
+o Jordaan|Kanal kenarı kafeler
+o De Pijp|Pazar ve brunch
+g Rijksmuseum|Müze|150|Rembrandt'ın Gece Devriyesi.|52.3600,4.8852
+g Van Gogh Müzesi|Müze|110|En büyük Van Gogh koleksiyonu.|52.3584,4.8811
+g Anne Frank Evi|Müze|75|Gizli bölme ve günlük.|52.3752,4.8840
+g Vondelpark|Park ve bahçe|50|Şehrin en sevilen parkı.|52.3580,4.8686
+g Dam Meydanı|Görülecek yer|25|Kraliyet Sarayı'nın önü.|52.3731,4.8926
+g Begijnhof|Tarihî yer|25|Sessiz bir Orta Çağ avlusu.|52.3694,4.8901
+g Albert Cuyp Pazarı|Çarşı ve pazar|50|Şehrin en büyük sokak pazarı.|52.3559,4.8950
+# Berlin|DE|52.5200,13.4050|Yakın tarihin şehri. Toplu taşıma günlük biletle rahattır.
+y Currywurst|Köri soslu sosis
+y Döner|Berlin usulü, bol salatalı
+y Berliner|Reçelli çörek
+o Kreuzberg|Canlı sokaklar ve dünya mutfağı
+o Prenzlauer Berg|Sakin kafeler
+g Brandenburg Kapısı|Görülecek yer|25|Birleşmenin simgesi.|52.5163,13.3777
+g Reichstag|Manzara noktası|75|Cam kubbe ücretsiz ama kayıt ister.|52.5186,13.3762
+g Doğu Yakası Galerisi|Tarihî yer|50|Berlin Duvarı'nın resimli bölümü.|52.5050,13.4397
+g Berlin Duvarı Anıtı|Tarihî yer|60|Duvarın korunan hâli ve belge merkezi.|52.5351,13.3902
+g Neues Museum|Müze|100|Nefertiti büstü. Bergama Müzesi uzun süreli yenilemede.|52.5203,13.3977
+g Holokost Anıtı|Tarihî yer|45|Binlerce beton bloktan anıt.|52.5139,13.3788
+g Berlin Katedrali|Kilise|50|Müzeler Adası'nda, kubbesine çıkılır.|52.5191,13.4010
+g Tiergarten|Park ve bahçe|50|Merkezdeki büyük park.|52.5145,13.3501
+# Viyana|AT|48.2082,16.3738|Saraylar, müzik ve kahvehaneler. Opera için ayakta biletler ucuzdur.
+y Schnitzel|Dana etinden ince
+y Sachertorte|Kayısılı çikolatalı pasta
+y Apfelstrudel|Elmalı, vanilya soslu
+o Kahvehaneler|Gazete ve pasta eşliğinde uzun oturma
+o Naschmarkt|Açık hava pazarı ve lokantalar
+g Schönbrunn Sarayı|Tarihî yer|150|Habsburgların yazlık sarayı ve bahçeleri.|48.1845,16.3122
+g Aziz Stefan Katedrali|Kilise|50|Renkli çatısıyla merkezin kalbi.|48.2085,16.3731
+g Hofburg|Müze|110|Sisi Müzesi ve imparatorluk daireleri.|48.2065,16.3655
+g Belvedere Sarayı|Müze|110|Klimt'in Öpücük tablosu.|48.1915,16.3808
+g Sanat Tarihi Müzesi|Müze|130|Bruegel koleksiyonu.|48.2038,16.3617
+g Viyana Devlet Operası|Görülecek yer|50|Rehberli turla gezilir.|48.2030,16.3691
+g Prater|Eğlence parkı|90|Tarihî dönme dolap.|48.2166,16.3959
+# Prag|CZ|50.0755,14.4378|Masal gibi eski şehir. Köprüyü gün doğumunda geçin.
+y Gulaş|Hamur köftesi knedlíky ile
+y Svíčková|Kremalı sebze soslu dana
+y Trdelník|Şekerli makara çöreği
+o Vinohrady|Yerel kafeler
+o Vltava kıyısı|Nehirde oturma
+g Prag Kalesi|Tarihî yer|150|Aziz Vitus Katedrali kalenin içindedir.|50.0905,14.4005
+g Karl Köprüsü|Görülecek yer|40|Heykelli Orta Çağ köprüsü.|50.0865,14.4114
+g Astronomik Saat|Görülecek yer|20|Her saat başı figürler döner.|50.0870,14.4207
+g Eski Şehir Meydanı|Görülecek yer|40|Týn Kilisesi ve renkli evler.|50.0875,14.4213
+g Yahudi Mahallesi|Müze|90|Eski mezarlık ve sinagoglar.|50.0900,14.4170
+g Petřín Kulesi|Manzara noktası|70|Tepeye fünikülerle çıkılır.|50.0835,14.3951
+g Strahov Manastırı|Müze|50|Barok kütüphane salonları.|50.0861,14.3892
+# Budapeşte|HU|47.4979,19.0402|Tuna'nın iki yakası. Akşam parlamento ışıklarını kaçırmayın.
+y Gulaş çorbası|Paprikalı
+y Lángos|Kızarmış hamur, ekşi krema ve peynir
+y Kürtőskalács|Baca keki
+o Yahudi Mahallesi|Avlulu harabe barlar
+o Tuna kıyısı|Akşam yürüyüşü
+g Parlamento Binası|Görülecek yer|60|Turlar için önceden bilet alın.|47.5071,19.0457
+g Balıkçı Tabyası|Manzara noktası|45|Parlamento'ya karşı masalsı kuleler.|47.5022,19.0348
+g Buda Kalesi|Tarihî yer|90|Ulusal Galeri burada.|47.4962,19.0396
+g Széchenyi Hamamı|Görülecek yer|150|Açık havada sıcak termal havuzlar.|47.5186,19.0819
+g Zincirli Köprü|Görülecek yer|25|Buda ile Peşte'yi bağlayan ilk kalıcı köprü.|47.4991,19.0437
+g Aziz Stefan Bazilikası|Kilise|50|Kubbesinden şehir görünür.|47.5008,19.0539
+g Gül Baba Türbesi|Tarihî yer|35|Osmanlı döneminden kalan türbe.|47.5160,19.0350
+g Büyük Çarşı|Çarşı ve pazar|50|Paprika ve lángos için.|47.4870,19.0585
+# Atina|GR|37.9838,23.7275|Antik dünyanın kalbi. Akropolis'e açılış saatinde gidin.
+y Suvlaki|Pide arasında ya da şişte
+y Musakka|Beşamelli
+y Loukoumades|Ballı lokma
+o Plaka|Merdivenli sokaklarda tavernalar
+o Psirri|Akşam mezeleri ve müzik
+g Akropolis|Tarihî yer|120|Parthenon ve Erekhtheion.|37.9715,23.7257
+g Akropolis Müzesi|Müze|100|Cam zemininin altında antik mahalle.|37.9685,23.7285
+g Antik Agora|Tarihî yer|80|Hephaistos Tapınağı çok iyi korunmuştur.|37.9750,23.7222
+g Ulusal Arkeoloji Müzesi|Müze|120|Agamemnon Maskesi.|37.9891,23.7327
+g Likavitos Tepesi|Manzara noktası|60|Gün batımı için en yüksek nokta.|37.9819,23.7431
+g Panathinaiko Stadyumu|Tarihî yer|45|İlk modern olimpiyatların mermer stadı.|37.9683,23.7411
+g Monastiraki|Çarşı ve pazar|50|Bit pazarı ve meydan.|37.9763,23.7258
+# Saraybosna|BA|43.8563,18.4131|Doğu ile Batı'nın buluştuğu şehir. Merkez yürüyerek gezilir.
+y Ćevapi|Somun içinde küçük köfteler
+y Burek|Kıymalı kol böreği
+y Bosna kahvesi|Cezvede, lokumla
+o Başçarşı|Kahveciler
+o Sarı Tabya|Gün batımı
+g Başçarşı|Çarşı ve pazar|75|Osmanlı çarşısı ve Sebil.|43.8597,18.4313
+g Gazi Hüsrev Bey Camii|Cami|40|Bosna'nın en önemli Osmanlı eseri.|43.8591,18.4290
+g Latin Köprüsü|Tarihî yer|25|Birinci Dünya Savaşı'nı başlatan suikastın yeri.|43.8578,18.4289
+g Umut Tüneli|Müze|75|Kuşatma altındaki şehrin can damarı.|43.8198,18.3371
+g Sarı Tabya|Manzara noktası|40|Şehre tepeden bakan eski burç.|43.8608,18.4390
+g Vijećnica|Tarihî yer|45|Yeniden yapılan eski kütüphane.|43.8592,18.4334
+g Trebević Teleferiği|Manzara noktası|90|Terk edilmiş olimpiyat kızak pistine çıkar.|43.8560,18.4320
+# Belgrad|RS|44.7866,20.4489|Tuna ile Sava'nın birleştiği, gece hayatı güçlü şehir.
+y Pljeskavica|Büyük ızgara köfte
+y Karađorđeva šnicla|İçi kaymaklı rulo şnitzel
+y Ajvar|Közlenmiş biber ezmesi
+o Skadarlija|Müzikli tarihî lokantalar
+o Savamala|Nehir kenarı barlar
+g Kalemegdan|Tarihî yer|100|İki nehrin birleştiği yerde kale ve park.|44.8231,20.4500
+g Aziz Sava Kilisesi|Kilise|50|Altın mozaikli dev Ortodoks kilisesi.|44.7980,20.4691
+g Nikola Tesla Müzesi|Müze|60|Çalışan deney gösterileri.|44.8052,20.4707
+g Knez Mihailova|Görülecek yer|45|Ana yaya caddesi.|44.8180,20.4560
+g Skadarlija|Görülecek yer|45|Bohem mahalle.|44.8178,20.4646
+g Zemun Gardoş Kulesi|Manzara noktası|60|Tuna kıyısında eski semt.|44.8486,20.4090
+g Sırbistan Ulusal Müzesi|Müze|80|Cumhuriyet Meydanı'nda.|44.8166,20.4598
+# Üsküp|MK|41.9981,21.4254|Osmanlı izleri çok güçlü. Matka Kanyonu için yarım gün ayırın.
+y Tavče gravče|Güveçte fasulye
+y Köfte|Eski çarşıda ızgara
+y Trileçe|Sütlü tatlı
+o Türk Çarşısı|Çay ve tatlı
+o Debar Maalo|Akşam yemeği
+g Taş Köprü|Görülecek yer|25|Vardar üzerinde Fatih dönemi köprüsü.|41.9971,21.4330
+g Üsküp Kalesi|Manzara noktası|45|Şehre hâkim surlar.|42.0003,21.4340
+g Türk Çarşısı|Çarşı ve pazar|80|Balkanların en büyük eski çarşılarından.|42.0010,21.4370
+g Mustafa Paşa Camii|Cami|30|Kalenin karşısında 15. yüzyıl camisi.|41.9993,21.4350
+g Matka Kanyonu|Görülecek yer|150|Tekne turu ve kano.|41.9500,21.2980
+g Rahibe Teresa Anma Evi|Müze|30|Doğduğu şehirde anma evi.|41.9947,21.4300
+# Tiflis|GE|41.7151,44.8271|Renkli balkonlar ve kükürtlü hamamlar. Kısa kaçamak için uygun.
+y Haçapuri|Peynirli pide, yumurtalısı ünlü
+y Hinkali|Sulu büyük mantı
+y Çurçhela|Cevizli üzüm sucuğu
+o Şardeni Sokağı|Kafeler
+o Fabrika|Avlulu buluşma yeri
+g Narikala Kalesi|Manzara noktası|60|Teleferikle çıkılır. Onarım nedeniyle içi kapalı olabilir.|41.6879,44.8088
+g Abanotubani|Görülecek yer|75|Kubbeli kükürt hamamları.|41.6877,44.8110
+g Kutsal Üçleme Katedrali|Kilise|60|Sameba, şehrin en büyük kilisesi.|41.6974,44.8166
+g Barış Köprüsü|Görülecek yer|20|Cam ve çelikten yaya köprüsü.|41.6929,44.8084
+g Gürcistan Ulusal Müzesi|Müze|80|Altın hazinesi.|41.6961,44.8001
+g Mtatsminda Parkı|Eğlence parkı|100|Fünikülerle çıkılan tepe parkı.|41.6950,44.7850
+# Bakü|AZ|40.4093,49.8671|Eski surlar ile Alev Kuleleri yan yana. Rüzgârına hazırlıklı olun.
+y Şah pilavı|Lavaş içinde pişen pilav
+y Düşbere|Küçük mantılı çorba
+y Kutab|İnce otlu ya da etli gözleme
+o Bulvar|Hazar kıyısında yürüyüş
+o İçerişehir|Çay ve reçel
+g İçerişehir|Tarihî yer|100|Surlarla çevrili eski şehir.|40.3664,49.8352
+g Kız Kalesi|Tarihî yer|45|Gizemli silindir kule.|40.3662,49.8373
+g Şirvanşahlar Sarayı|Müze|70|15. yüzyıl saray külliyesi.|40.3661,49.8334
+g Haydar Aliyev Merkezi|Müze|100|Zaha Hadid tasarımı akışkan bina.|40.3959,49.8677
+g Şehitler Hıyabanı|Manzara noktası|50|Alev Kuleleri ve Hazar manzarası, Türk şehitliği de buradadır.|40.3585,49.8290
+g Halı Müzesi|Müze|60|Rulo halı biçiminde bina.|40.3598,49.8357
+# Dubai|AE|25.2048,55.2708|Çöl ve gökdelenler. Kasım ile mart arası en rahat dönemdir.
+y Şavurma|Sokak klasiği
+y Emirlik kahvaltısı|Balalit ve chebab
+y Lokma benzeri luqaimat|Hurma pekmeziyle
+o Dubai Marina|Kıyıda yürüyüş ve kafeler
+o Al Seef|Dere kenarında oturma
+g Burj Khalifa|Manzara noktası|100|Dünyanın en yüksek binası.|25.1972,55.2744
+g Dubai Mall|Alışveriş merkezi|120|Akvaryum ve fıskiye gösterisi.|25.1985,55.2796
+g Al Fahidi|Tarihî yer|70|Rüzgâr kuleli eski mahalle.|25.2637,55.3000
+g Altın Çarşısı|Çarşı ve pazar|50|Deira'da, abra kayığıyla geçin.|25.2697,55.2970
+g Gelecek Müzesi|Müze|110|Halka biçimli bina, bilet önceden.|25.2193,55.2820
+g Jumeirah Plajı|Plaj|120|Burj Al Arab manzarası.|25.1640,55.2080
+g Dubai Frame|Manzara noktası|60|Eski ve yeni şehri çerçeveleyen yapı.|25.2355,55.3004
+# New York|US|40.7580,-73.9855|Hiç uyumayan şehir. Mahalle başına yarım gün düşünün.
+y Pizza dilimi|Ayaküstü klasik
+y Bagel|Krem peynir ve somonla
+y Pastrami sandviç|Yahudi şarküterisi geleneği
+y Cheesecake|Yoğun ve sade
+o Greenwich Village|Kafeler ve caz
+o Williamsburg|Nehir kenarı ve brunch
+g Özgürlük Heykeli|Görülecek yer|180|Feribot Battery Park'tan kalkar.|40.6892,-74.0445
+g Central Park|Park ve bahçe|120|Bisiklet kiralamak iyi fikirdir.|40.7812,-73.9665
+g Metropolitan Sanat Müzesi|Müze|180|Dünyanın en büyük müzelerinden.|40.7794,-73.9632
+g Empire State Binası|Manzara noktası|75|Gece geç saatte sıra azalır.|40.7484,-73.9857
+g Brooklyn Köprüsü|Görülecek yer|60|Brooklyn'den Manhattan'a doğru yürüyün.|40.7061,-73.9969
+g Times Meydanı|Görülecek yer|30|Işıklar için akşam gidin.|40.7580,-73.9855
+g 11 Eylül Anıtı ve Müzesi|Müze|110|Anıt ücretsiz, müze biletli.|40.7115,-74.0134
+g High Line|Park ve bahçe|60|Eski demiryolu üstünde park.|40.7480,-74.0048
+g MoMA|Müze|120|Van Gogh'un Yıldızlı Gece'si.|40.7614,-73.9776
+# Tokyo|JP|35.6762,139.6503|Gelenek ve teknoloji. Ulaşım kartı alın, bazı küçük yerler nakit ister.
+y Suşi|Tsukiji çevresinde sabah
+y Ramen|Bilet makinesinden sipariş
+y Tempura|Çıtır karides ve sebze
+y Matcha tatlıları|Asakusa'da
+o Shimokitazawa|İkinci el dükkânlar ve kafeler
+o Shinjuku Gyoen|Çimlerde dinlenme
+g Senso-ji|Tapınak|60|Asakusa'da şehrin en eski tapınağı.|35.7148,139.7967
+g Shibuya Kavşağı|Görülecek yer|30|Dünyanın en kalabalık yaya geçitlerinden.|35.6595,139.7005
+g Meiji Tapınağı|Tapınak|60|Orman içinde Şinto tapınağı.|35.6764,139.6993
+g Tokyo Skytree|Manzara noktası|80|634 metrelik kule.|35.7101,139.8107
+g Ueno Parkı|Park ve bahçe|90|Müzeler ve kiraz ağaçları.|35.7156,139.7745
+g Tokyo Ulusal Müzesi|Müze|110|Samuray kılıçları ve sanat eserleri.|35.7188,139.7765
+g Tsukiji Dış Pazarı|Çarşı ve pazar|60|Sokak lezzetleri, sabah gidin.|35.6655,139.7707
+g Akihabara|Çarşı ve pazar|80|Elektronik ve anime.|35.6984,139.7731
+# Kahire|EG|30.0444,31.2357|Piramitler ve kalabalık çarşılar. Ulaşımda uygulamalı taksi kullanın.
+y Koşari|Pirinç, mercimek ve makarna
+y Ful ve tamiya|Kahvaltılık bakla ve falafel
+y Ümmü Ali|Sütlü yufkalı tatlı
+o Zamalek|Nil kıyısında kafeler
+o Han el-Halili|Tarihî kahvehaneler
+g Giza Piramitleri|Tarihî yer|180|Antik dünyanın yedi harikasından ayakta kalan tek eser.|29.9792,31.1342
+g Büyük Mısır Müzesi|Müze|180|Tutankhamun hazineleri, piramitlerin yanında.|29.9940,31.1200
+g Han el-Halili|Çarşı ve pazar|80|Orta Çağ'dan kalan çarşı.|30.0477,31.2623
+g Selahaddin Kalesi|Tarihî yer|100|Kavalalı Mehmet Ali Paşa Camii burada.|30.0299,31.2611
+g Muiz Caddesi|Tarihî yer|70|Fatımi ve Memlûk eserleri.|30.0510,31.2610
+g Kahire Kulesi|Manzara noktası|50|Nil ve şehir manzarası.|30.0459,31.2243
+# Floransa|IT|43.7696,11.2558|Rönesans'ın doğduğu şehir. Merkez yürüyerek gezilir.
+y Bistecca alla fiorentina|Kalın dana biftek, paylaşılır
+y Lampredotto|Sokak sandviçi
+y Schiacciata|İçi dolu yassı ekmek
+o Santo Spirito|Meydanda akşam
+o Oltrarno|Zanaatkârlar ve şarap barları
+g Floransa Katedrali|Kilise|100|Brunelleschi'nin kubbesine 463 basamakla çıkılır.|43.7731,11.2560
+g Uffizi Galerisi|Müze|150|Botticelli'nin Venüs'ün Doğuşu.|43.7678,11.2553
+g Accademia Galerisi|Müze|70|Michelangelo'nun Davut heykeli.|43.7769,11.2588
+g Vecchio Köprüsü|Görülecek yer|25|Üzerinde kuyumcular olan köprü.|43.7680,11.2531
+g Michelangelo Meydanı|Manzara noktası|45|Gün batımında bütün şehir.|43.7629,11.2650
+g Vecchio Sarayı|Müze|75|Signoria Meydanı'nda.|43.7693,11.2562
+g Boboli Bahçeleri|Park ve bahçe|80|Pitti Sarayı'nın arkasında.|43.7625,11.2484
+# Venedik|IT|45.4408,12.3155|Kaybolmak planın parçası. Günübirlik ziyaretçiler için giriş ücreti olabilir, tarihe bakın.
+y Cicchetti|Şarap barlarında küçük lokmalar
+y Mürekkep balıklı risotto|Lagün klasiği
+y Tiramisu|Bölgenin tatlısı
+o Cannaregio|Kanal kenarı barlar
+o Dorsoduro|Öğrenciler ve meydanlar
+g San Marco Bazilikası|Kilise|60|Altın mozaikler.|45.4345,12.3397
+g Dükler Sarayı|Müze|110|Ahlar Köprüsü'nden geçilir.|45.4337,12.3404
+g Rialto Köprüsü|Görülecek yer|30|Büyük Kanal'ın en eski köprüsü.|45.4380,12.3359
+g San Marco Çan Kulesi|Manzara noktası|40|Lagünün en iyi manzarası.|45.4341,12.3390
+g Burano|Görülecek yer|150|Renkli evler ve dantel adası.|45.4854,12.4167
+g Murano|Görülecek yer|110|Cam atölyeleri.|45.4585,12.3520
+g Peggy Guggenheim Koleksiyonu|Müze|80|Modern sanat.|45.4308,12.3315

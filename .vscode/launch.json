@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Akıllı Seyahat",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "derle",
+      "program": "${workspaceFolder}/SmartTravel.UI/bin/Debug/net10.0-windows/SmartTravel.UI.exe",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
