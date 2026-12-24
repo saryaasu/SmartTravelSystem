@@ -19,7 +19,9 @@ static class Program
         DevExpress.XtraEditors.Controls.Localizer.Active = new TurkishEditors();
         AppDomain.CurrentDomain.UnhandledException += (_, e) => Log(e.ExceptionObject);
         Application.ThreadException += (_, e) => { Log(e.Exception); XtraMessageBox.Show(e.Exception.Message, "Beklenmeyen hata", MessageBoxButtons.OK, MessageBoxIcon.Error); };
-        Application.Run(new MainForm());
+        var trips = new SqliteTripRepository(SqliteTripRepository.DefaultFile);
+        OldTripFiles.Import(Path.Combine(ApiClient.DataFolder, "geziler"), trips);
+        Application.Run(new MainForm(trips));
     }
 
     /// <summary>Hata ayrıntısını %LocalAppData%\SmartTravelSystem\hata.txt dosyasına ekler.</summary>

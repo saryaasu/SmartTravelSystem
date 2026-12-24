@@ -136,20 +136,87 @@ public class CoreTests : IDisposable
         Assert.All(handler.Calls, c => Assert.Contains("archive", c));
     }
 
-    [Fact]
-    public void Kayit_geri_yuklenir()
+    static string Dump(Trip t) => System.Text.Json.JsonSerializer.Serialize(t);
+
+    Trip FullTrip()
     {
-        var trip = new Trip { Request = Request(), Notes = "not", Places = Places(2), Weather = [new DayWeather { Date = Today, Min = 1 }] };
-        trip.Plan = Planner.Build(trip.Request, trip.Places, trip.Weather);
-        trip.Packing = Packing.Build(trip.Request, trip.Weather);
-        trip.Packing[0].Packed = true;
-        var file = Path.Combine(_dir, "a.seyahat");
-        TripStore.Save(trip, file);
-        var back = TripStore.Load(file);
-        Assert.True(back.Packing[0].Packed);
-        Assert.Equal(trip.Plan.Count, back.Plan.Count);
-        Assert.Equal(trip.Plan[0].Start, back.Plan[0].Start);
-        Assert.Equal("Roma", back.Request.Destination.Name);
+        var r = Request();
+        r.Destination = Guide.Find("Roma")!.Destination;
+        r.Origin = Guide.Find("Ankara")!.Destination;
+        r.TotalBudget = 40000.5m;
+        r.Interests = Interest.Tarih | Interest.Deniz;
+        var t = TripService.Create(r, Today);
+        TripService.Exclude(t, t.Plan.First(p => p.Type == "Gezi").PlaceId);
+        TripService.Pin(t, t.OfKind(PlaceKind.Gezi).Last(p => !t.Excluded.Contains(p.Id)).Id);
+        t.Weather = [new DayWeather { Date = r.Start, Min = -1.5, Max = 7.25, RainMm = 3, RainChance = 60, Uv = 2.5, Summary = "Yağmurlu", IsForecast = true }, new DayWeather { Date = r.Start.AddDays(1) }];
+        t.Packing[0].Packed = true;
+        t.Todos[1].Done = true;
+        t.Budget[0].Spent = 1234.56m;
+        t.RateToTry = 55.0412m;
+        t.Notes = "Otel'in adı: \"Çınar\"; DROP TABLE Geziler; --";
+        t.Warnings = ["Fotoğraflar alınamadı."];
+        return t;
+    }
+
+    [Fact]
+    public void Veritabani_geziyi_eksiksiz_geri_verir()
+    {
+        var file = Path.Combine(_dir, "gezi.db");
+        var trip = FullTrip();
+        new SqliteTripRepository(file).Save(trip);
+        var db = new SqliteTripRepository(file); // uygulama yeniden açılmış gibi
+        Assert.Equal(Dump(trip), Dump(db.Load(trip.Id)!));
+        trip.Notes = "değişti";
+        db.Save(trip);
+        Assert.Equal(Dump(trip), Dump(db.Load(trip.Id)!));
+        var header = Assert.Single(db.List());
+        Assert.Equal("Roma", header.Request.Destination.Name);
+        Assert.Equal("Ankara", header.Request.Origin!.Name);
+    }
+
+    [Fact]
+    public void Silinen_gezinin_bagli_kayitlari_da_silinir()
+    {
+        var file = Path.Combine(_dir, "gezi.db");
+        var db = new SqliteTripRepository(file);
+        var (a, b) = (FullTrip(), FullTrip());
+        db.Save(a);
+        db.Save(b);
+        db.Delete(a.Id);
+        Assert.Null(db.Load(a.Id));
+        Assert.Equal(Dump(b), Dump(db.Load(b.Id)!));
+        db.Delete(b.Id);
+        using var con = new Microsoft.Data.Sqlite.SqliteConnection($"Data Source={file};Pooling=False");
+        con.Open();
+        var tables = new List<string>();
+        using (var cmd = con.CreateCommand())
+        {
+            cmd.CommandText = "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'";
+            using var r = cmd.ExecuteReader();
+            while (r.Read()) tables.Add(r.GetString(0));
+        }
+        Assert.Equal(11, tables.Count);
+        foreach (var table in tables)
+        {
+            using var cmd = con.CreateCommand();
+            cmd.CommandText = $"SELECT COUNT(*) FROM {table}";
+            Assert.Equal(0L, cmd.ExecuteScalar());
+        }
+    }
+
+    [Fact]
+    public void Eski_json_kayitlari_bir_kez_aktarilir()
+    {
+        var folder = Directory.CreateDirectory(Path.Combine(_dir, "geziler")).FullName;
+        var trip = FullTrip();
+        var json = new System.Text.Json.JsonSerializerOptions { Converters = { new System.Text.Json.Serialization.JsonStringEnumConverter() } };
+        File.WriteAllText(Path.Combine(folder, trip.Id + ".json"), System.Text.Json.JsonSerializer.Serialize(trip, json), Encoding.UTF8);
+        File.WriteAllText(Path.Combine(folder, "bozuk.json"), "{");
+        var db = new SqliteTripRepository(Path.Combine(_dir, "gezi.db"));
+        Assert.Equal(1, OldTripFiles.Import(folder, db));
+        Assert.Equal(Dump(trip), Dump(db.Load(trip.Id)!));
+        Assert.Equal(0, OldTripFiles.Import(folder, db));
+        Assert.True(File.Exists(Path.Combine(folder, trip.Id + ".json.aktarildi")));
     }
 
     [Fact]

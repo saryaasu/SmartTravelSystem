@@ -494,3 +494,7 @@ $RECYCLE.BIN/
 "*.db" 
 "*.sqlite" 
 "appsettings.Development.json" 
+
+# Kurulum çıktıları
+kurulum/yayin/
+kurulum/*.exe

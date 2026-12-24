@@ -12,7 +12,7 @@ namespace SmartTravel.Data;
 /// </summary>
 public sealed class ApiClient : IDisposable
 {
-    public const string UserAgent = "SmartTravelSystem/2.1 (kisisel masaustu uygulamasi)";
+    public const string UserAgent = "SmartTravelSystem/2.2 (kisisel masaustu uygulamasi)";
     readonly HttpClient _http;
     readonly string _cache;
     readonly ConcurrentDictionary<string, DateTime> _resting = new();

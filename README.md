@@ -28,12 +28,43 @@ VS Code ile: klasörü açın, Microsoft'un **C#** eklentisini ekleyin, F5'e bas
 | Proje | İçinde ne var |
 |---|---|
 | `SmartTravel.Entities` | Gezi, yer, gün, valiz ve bütçe sınıfları |
-| `SmartTravel.Data` | Hazır şehir rehberi (`rehber.txt`), internet kaynakları, önbellek, gezi kaydı |
+| `SmartTravel.Data` | Hazır şehir rehberi (`rehber.txt`), internet kaynakları, önbellek, SQLite veritabanı |
 | `SmartTravel.Services` | Günlük plan, valiz, yapılacaklar, bütçe, rapor |
 | `SmartTravel.UI` | DevExpress arayüzü |
 | `SmartTravel.Tests` | Testler: `dotnet test SmartTravel.Tests` |
 
 Yeni şehir eklemek için `SmartTravel.Data/rehber.txt` dosyasındaki bir şehri örnek alın.
+
+## Veritabanı
+
+Kayıtlı geziler SQLite veritabanında durur: `%LocalAppData%\SmartTravelSystem\SmartTravel.db`. Sunucu kurmak gerekmez, dosya ilk açılışta kendiliğinden oluşur. Tablolar [`veritabani.sql`](SmartTravel.Data/veritabani.sql) dosyasındadır. İçine bakmak için [DB Browser for SQLite](https://sqlitebrowser.org) kullanabilirsiniz. Önceki sürümün JSON kayıtları ilk açılışta aktarılır.
+
+```mermaid
+erDiagram
+    Destinasyonlar ||--o{ Geziler : "varış"
+    Destinasyonlar |o--o{ Geziler : "çıkış"
+    Geziler ||--o{ Yerler : ""
+    Geziler ||--o{ YerTercihleri : ""
+    Geziler ||--o{ PlanDuraklari : ""
+    Yerler |o--o{ PlanDuraklari : ""
+    Geziler ||--o{ HavaDurumu : ""
+    Geziler ||--o{ ValizEsyalari : ""
+    Geziler ||--o{ Yapilacaklar : ""
+    Geziler ||--o{ ButceKalemleri : ""
+    Geziler ||--o{ Oneriler : ""
+    Geziler ||--o{ Uyarilar : ""
+```
+
+## Kurulum dosyası hazırlama
+
+[NSIS](https://nsis.sourceforge.io) kurun, proje klasöründe sırayla çalıştırın:
+
+```
+dotnet publish SmartTravel.UI -c Release -r win-x64 --self-contained -o kurulum/yayin
+makensis kurulum/kurulum.nsi
+```
+
+`kurulum/AkilliSeyahatKurulum.exe` oluşur. Kurulan bilgisayarda .NET gerekmez. Kaldırınca kayıtlı geziler silinmez. Lisanssız ya da deneme sürümü DevExpress ile derlenen kurulum dosyası başkalarına dağıtılamaz.
 
 ## Veriler nereden geliyor
 
@@ -54,4 +85,4 @@ Hiçbiri anahtar istemez. Çok kullanıcılı ya da ticari bir ürün için ücr
 - Yorum puanı, fiyat ve boş oda bilgisi yoktur. Bir yere basınca Google Haritalar açılır.
 - Rehberdeki konum ve süreler yaklaşıktır. Açılış saatlerini gitmeden doğrulayın.
 - 14 günden uzak tarihlerde son üç yılın aynı günlerinin ortalaması gösterilir.
-- Geziler `%LocalAppData%\SmartTravelSystem` klasöründe saklanır. Hata ayrıntıları aynı yerdeki `hata.txt` dosyasındadır.
+- Hata ayrıntıları `%LocalAppData%\SmartTravelSystem\hata.txt` dosyasındadır.

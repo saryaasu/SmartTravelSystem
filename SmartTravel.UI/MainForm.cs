@@ -7,6 +7,7 @@ namespace SmartTravel.UI;
 
 sealed class MainForm : XtraForm
 {
+    readonly ITripRepository _trips;
     readonly ApiClient _http = new();
     readonly TravelApi _api;
     readonly RequestPanel _request;
@@ -21,13 +22,15 @@ sealed class MainForm : XtraForm
     CancellationTokenSource? _work;
     static DateOnly Today => DateOnly.FromDateTime(DateTime.Today);
 
-    public MainForm()
+    public MainForm(ITripRepository trips)
     {
+        _trips = trips;
         _api = new TravelApi(_http);
         _map = new MapPage(_http) { Visible = false };
         PhotoCache.Api = _api;
         _request = new RequestPanel(_api) { Dock = DockStyle.Fill };
         Text = "Akıllı Seyahat";
+        IconOptions.Icon = Icon.ExtractAssociatedIcon(Environment.ProcessPath!);
         Size = new Size(1360, 860);
         MinimumSize = new Size(1040, 680);
         StartPosition = FormStartPosition.CenterScreen;
@@ -67,7 +70,7 @@ sealed class MainForm : XtraForm
         _map.Visible = _current == "harita";
         _notesPage.Visible = _current == "not";
         _page.Visible = !_map.Visible && !_notesPage.Visible;
-        if (_current == "ana") { _page.Show(Pages.Home(TripStore.All()), keepScroll); return; }
+        if (_current == "ana") { _page.Show(Pages.Home(_trips.List()), keepScroll); return; }
         if (_trip is not { } t) return;
         switch (_current)
         {
@@ -100,7 +103,7 @@ sealed class MainForm : XtraForm
             case "sehir": _request.Pick(Guide.Find(value)!.Destination); return;
             case "ac": Open(value); return;
             case "sil":
-                if (Ask("Bu gezi silinsin mi?")) { TripStore.Delete(value); if (_trip?.Id == value) { _work?.Cancel(); _trip = null; } Draw(true); }
+                if (Ask("Bu gezi silinsin mi?")) { _trips.Delete(value); if (_trip?.Id == value) { _work?.Cancel(); _trip = null; } Draw(true); }
                 return;
         }
         if (_trip is not { } t) return;
@@ -166,7 +169,7 @@ sealed class MainForm : XtraForm
 
     void Open(string id)
     {
-        if (TripStore.All().FirstOrDefault(t => t.Id == id) is not { } trip) return;
+        if (_trips.Load(id) is not { } trip) return;
         _work?.Cancel();
         _trip = trip;
         Go("ozet");
@@ -193,16 +196,20 @@ sealed class MainForm : XtraForm
             work.Dispose();
         }
         if (IsDisposed) return;
-        TripStore.AutoSave(trip);
+        Save(trip);
         if (_trip == trip) Draw(true);
     }
 
     // ---------- Kayıt ve dışa aktarma ----------
     void Save()
     {
-        if (_trip is null) return;
-        try { TripStore.AutoSave(_trip); }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Tell("Gezi kaydedilemedi.\n\n" + e.Message); }
+        if (_trip is not null) Save(_trip);
+    }
+
+    void Save(Trip trip)
+    {
+        try { _trips.Save(trip); }
+        catch (System.Data.Common.DbException e) { Tell("Gezi kaydedilemedi.\n\n" + e.Message); }
     }
 
     void ExportPdf(Trip t) => Export(t, "PDF|*.pdf", ".pdf", path => PdfReport.Write(Report.Build(t, true), path));
