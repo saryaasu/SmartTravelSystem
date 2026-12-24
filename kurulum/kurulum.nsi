@@ -1,11 +1,9 @@
-; Akıllı Seyahat kurulum dosyası (NSIS 3).
+﻿; Akıllı Seyahat kurulum dosyası (NSIS 3).
 ; Önce uygulama kurulum/yayin klasörüne yayımlanır, sonra: makensis kurulum/kurulum.nsi
-!ifdef HEDEF64
-  Target amd64-unicode ; 64 bit kurulum (Linux paketindeki NSIS destekler)
-!else
-  Unicode true
-!endif
+Unicode true
 !include "MUI2.nsh"
+!include "FileFunc.nsh"
+!include "x64.nsh"
 
 !define AD "Akıllı Seyahat"
 !define SURUM "2.2.0"
@@ -18,7 +16,8 @@ OutFile "AkilliSeyahatKurulum.exe"
 RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\AkilliSeyahat"
 InstallDirRegKey HKCU "Software\AkilliSeyahat" "Klasor"
-SetCompressor /SOLID lzma
+; /SOLID kullanılmaz: dosyalar tek tek açılır, geçici klasörde büyük yer gerekmez.
+SetCompressor lzma
 ManifestDPIAware true
 
 VIProductVersion "${SURUM}.0"
@@ -39,6 +38,23 @@ VIAddVersionKey "LegalCopyright" ""
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "Turkish"
+
+Function .onInit
+  ${IfNot} ${RunningX64}
+    MessageBox MB_ICONSTOP "${AD} yalnızca 64 bit Windows'ta çalışır."
+    Abort
+  ${EndIf}
+  ; Önerilen sürücüde 400 MB yer yoksa ve D: uygunsa klasör olarak D: önerilir.
+  StrCpy $0 $INSTDIR 3
+  ${DriveSpace} "$0" "/D=F /S=M" $1
+  ${If} $1 < 400
+  ${AndIf} ${FileExists} "D:\*.*"
+    ${DriveSpace} "D:\" "/D=F /S=M" $2
+    ${If} $2 > 400
+      StrCpy $INSTDIR "D:\AkilliSeyahat"
+    ${EndIf}
+  ${EndIf}
+FunctionEnd
 
 Section "Uygulama"
   ; Dosyalar kendi alt klasöründe durur; kaldırırken yalnızca o klasör silinir.
