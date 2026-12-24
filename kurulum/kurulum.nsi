@@ -6,7 +6,7 @@ Unicode true
 !include "x64.nsh"
 
 !define AD "Akıllı Seyahat"
-!define SURUM "2.2.0"
+!define SURUM "2.2.1"
 !define EXE "SmartTravel.UI.exe"
 !define KAYIT "Software\Microsoft\Windows\CurrentVersion\Uninstall\AkilliSeyahat"
 
@@ -18,6 +18,8 @@ InstallDir "$LOCALAPPDATA\Programs\AkilliSeyahat"
 InstallDirRegKey HKCU "Software\AkilliSeyahat" "Klasor"
 ; /SOLID kullanılmaz: dosyalar tek tek açılır, geçici klasörde büyük yer gerekmez.
 SetCompressor lzma
+; Kopyalanamayan dosya atlanamaz: ya yeniden denenir ya da kurulum durur.
+AllowSkipFiles off
 ManifestDPIAware true
 
 VIProductVersion "${SURUM}.0"
@@ -39,6 +41,23 @@ VIAddVersionKey "LegalCopyright" ""
 !insertmacro MUI_UNPAGE_INSTFILES
 !insertmacro MUI_LANGUAGE "Turkish"
 
+; Uygulama açıkken dosyaları kilitlidir: silme yarım kalır ve kurulum bozulur.
+; Bu yüzden kurmadan ve kaldırmadan önce uygulamanın kapatılması beklenir.
+!macro KapanmasiniBekle
+  ${If} ${FileExists} "$INSTDIR\uygulama\${EXE}"
+    ${Do}
+      ClearErrors
+      FileOpen $0 "$INSTDIR\uygulama\${EXE}" a
+      ${IfNot} ${Errors}
+        FileClose $0
+        ${Break}
+      ${EndIf}
+      MessageBox MB_RETRYCANCEL|MB_ICONEXCLAMATION "${AD} şu anda açık. Uygulamayı kapatın, sonra Yeniden Dene'ye basın." /SD IDCANCEL IDRETRY +2
+      Abort "${AD} açık olduğu için işlem yapılmadı."
+    ${Loop}
+  ${EndIf}
+!macroend
+
 Function .onInit
   ${IfNot} ${RunningX64}
     MessageBox MB_ICONSTOP "${AD} yalnızca 64 bit Windows'ta çalışır."
@@ -58,9 +77,21 @@ FunctionEnd
 
 Section "Uygulama"
   ; Dosyalar kendi alt klasöründe durur; kaldırırken yalnızca o klasör silinir.
+  !insertmacro KapanmasiniBekle
   RMDir /r "$INSTDIR\uygulama"
   SetOutPath "$INSTDIR\uygulama"
+  ClearErrors
   File /r "yayin\*.*"
+  ${If} ${Errors}
+  ${OrIfNot} ${FileExists} "$OUTDIR\${EXE}"
+  ${OrIfNot} ${FileExists} "$OUTDIR\SmartTravel.UI.deps.json"
+  ${OrIfNot} ${FileExists} "$OUTDIR\SmartTravel.UI.runtimeconfig.json"
+  ${OrIfNot} ${FileExists} "$OUTDIR\SmartTravel.Entities.dll"
+  ${OrIfNot} ${FileExists} "$OUTDIR\SmartTravel.Data.dll"
+  ${OrIfNot} ${FileExists} "$OUTDIR\SmartTravel.Services.dll"
+    MessageBox MB_ICONSTOP "Bazı dosyalar kopyalanamadı, kurulum tamamlanmadı. ${AD} açıksa kapatın ve kurulumu yeniden çalıştırın." /SD IDOK
+    Abort "Bazı dosyalar kopyalanamadı."
+  ${EndIf}
   WriteUninstaller "$INSTDIR\Kaldir.exe"
   CreateShortcut "$SMPROGRAMS\${AD}.lnk" "$INSTDIR\uygulama\${EXE}"
   CreateShortcut "$DESKTOP\${AD}.lnk" "$INSTDIR\uygulama\${EXE}"
@@ -75,6 +106,7 @@ SectionEnd
 
 ; Kayıtlı geziler (%LocalAppData%\SmartTravelSystem) kaldırmada silinmez.
 Section "Uninstall"
+  !insertmacro KapanmasiniBekle
   RMDir /r "$INSTDIR\uygulama"
   Delete "$INSTDIR\Kaldir.exe"
   RMDir "$INSTDIR"

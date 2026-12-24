@@ -17,7 +17,7 @@ sealed class RequestPanel : XtraUserControl
     readonly SpinEdit _days = Spin(1, 30, 3), _adults = Spin(1, 20, 1), _children = Spin(0, 10, 0), _budget = Spin(0, 100_000_000, 0);
     readonly ComboBoxEdit _transport = Combo("Uçak", "Araba", "Otobüs", "Tren"), _tempo = Combo("Sakin", "Normal", "Yoğun"),
         _level = Combo("Ekonomik", "Orta", "Konforlu"), _radius = Combo("3 km", "8 km", "15 km", "25 km");
-    readonly CheckedListBoxControl _interests = new() { CheckOnClick = true, MultiColumn = true, ColumnWidth = 138 };
+    readonly CheckedListBoxControl _interests = new() { CheckOnClick = true, MultiColumn = true };
     static readonly int[] Radii = [3, 8, 15, 25];
     string _searched = "";
 
@@ -69,7 +69,8 @@ sealed class RequestPanel : XtraUserControl
         Pair("Ulaşım", _transport, "Tempo", _tempo);
         Pair("Harcama düzeyi", _level, "Arama yarıçapı", _radius);
         Wide("Toplam bütçe", _budget);
-        _interests.Height = 142;
+        _interests.SizeChanged += (_, _) => FitInterests();
+        _interests.HandleCreated += (_, _) => FitInterests();
         Wide("İlgi alanları", _interests);
         var row = table.RowCount++;
         Create.Dock = DockStyle.Top;
@@ -103,6 +104,15 @@ sealed class RequestPanel : XtraUserControl
             table.Controls.Add(l, col, row);
             table.SetColumnSpan(l, span);
         }
+    }
+
+    /// <summary>İlgi alanlarını iki sütuna sığdırır. Yazı boyu ekran ölçeğine göre değiştiği için ölçü sabit verilmez.</summary>
+    void FitInterests()
+    {
+        if (!_interests.IsHandleCreated || _interests.ClientSize.Width < 50) return;
+        var rows = (_interests.ItemCount + 1) / 2;
+        _interests.ColumnWidth = (_interests.ClientSize.Width - 12) / 2;
+        _interests.Height = rows * _interests.GetItemRectangle(0).Height + 14;
     }
 
     /// <summary>Ana sayfadaki bir şehir kartına basılınca formu doldurur.</summary>

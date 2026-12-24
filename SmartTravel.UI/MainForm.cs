@@ -51,6 +51,9 @@ sealed class MainForm : XtraForm
         _redraw.Tick += (_, _) => { _redraw.Stop(); Draw(true); };
         PhotoCache.Loaded += () => { if (IsHandleCreated && !IsDisposed) BeginInvoke(_redraw.Start); };
         FormClosing += (_, _) => { _work?.Cancel(); Save(); };
+        // Form paneli yazıyla birlikte ekran ölçeğine göre büyür (%125, %150).
+        HandleCreated += (_, _) => _form.Width = LogicalToDeviceUnits(330);
+        DpiChanged += (_, _) => _form.Width = LogicalToDeviceUnits(330);
         Shown += (_, _) => Go("ana");
     }
 
